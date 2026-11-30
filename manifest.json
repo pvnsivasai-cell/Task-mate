@@ -1,0 +1,11 @@
+{
+  "name": "TaskMate - Daily To Do List",
+  "short_name": "TaskMate",
+  "description": "Your daily task manager",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f3ff",
+  "theme_color": "#7657e8",
+  "orientation": "portrait"
+}
